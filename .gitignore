@@ -1,0 +1,5 @@
+audio/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+audio_resources/
